@@ -1,5 +1,5 @@
 #yes, this next line is real
-print("I just coded this on my Nothing phone 4a"
+print("I just coded this on my Nothing phone 4a")
 import string
 import random
 
