@@ -1,6 +1,6 @@
 # Android Python
 
-A collection of Python projects developed and experimented with directly on Android using **Termux**.
+A Python project developed and experimented with directly on Android using **Termux**.
 
 ## Project: Random Password Generator
 
